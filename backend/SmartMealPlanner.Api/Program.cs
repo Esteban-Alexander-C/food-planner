@@ -14,6 +14,12 @@ builder.Services.AddHttpClient<SuperfudisService>(client =>
     // Le damos un timeout por si Render está dormido en la primera llamada
     client.Timeout = TimeSpan.FromSeconds(60);
 });    
+
+builder.Services.AddHttpClient<GeminiService>(client =>
+{
+    client.Timeout = TimeSpan.FromSeconds(60);
+});
+
 builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
