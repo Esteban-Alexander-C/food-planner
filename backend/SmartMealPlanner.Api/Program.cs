@@ -1,5 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using SmartMealPlanner.Api.Data;
+using SmartMealPlanner.Api.Services;
+
 
 
 var builder = WebApplication.CreateBuilder(args);
@@ -7,6 +9,11 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlite(builder.Configuration.GetConnectionString("DefaultConnection")));
+builder.Services.AddHttpClient<SuperfudisService>(client =>
+{
+    // Le damos un timeout por si Render está dormido en la primera llamada
+    client.Timeout = TimeSpan.FromSeconds(60);
+});    
 builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
