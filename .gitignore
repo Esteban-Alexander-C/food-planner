@@ -1,0 +1,22 @@
+# --- ASP.NET Core / C# ---
+bin/
+obj/
+*.user
+*.suo
+*.cache
+appsettings.Development.json
+
+# --- React / Node ---
+node_modules/
+dist/
+build/
+
+# --- Secretos y entorno ---
+.env
+.env.local
+*.env
+
+# --- Editores y SO ---
+.vscode/
+.DS_Store
+Thumbs.db
