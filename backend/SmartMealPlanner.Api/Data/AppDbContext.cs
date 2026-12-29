@@ -9,4 +9,8 @@ public class AppDbContext : DbContext
 
     public DbSet<HouseholdMember> HouseholdMembers => Set<HouseholdMember>();
     public DbSet<IngredientCache> IngredientsCache => Set<IngredientCache>();
+    public DbSet<MealPlan> MealPlans => Set<MealPlan>();
+    public DbSet<Meal> Meals => Set<Meal>();
+    public DbSet<ShoppingListItem> ShoppingListItems => Set<ShoppingListItem>();
+    public DbSet<MealFeedback> MealFeedbacks => Set<MealFeedback>();
 }
