@@ -16,7 +16,7 @@ public class GeminiService
     {
         _httpClient = httpClient;
         _apiKey = configuration["Gemini:ApiKey"] ?? string.Empty;
-        _model = configuration["Gemini:Model"] ?? "gemini-3.5-flash-lite";
+            _model = configuration["Gemini:Model"] ?? "gemini-3.5-flash-lite";
     }
 
     public async Task<GeminiMealPlanOutput> GenerateWeeklyPlanAsync(

@@ -20,3 +20,6 @@ build/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# --- Base de datos local ---
+*.db
